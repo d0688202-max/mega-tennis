@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://d0688202-max.github.io/mega-tennis/sitemap.xml
